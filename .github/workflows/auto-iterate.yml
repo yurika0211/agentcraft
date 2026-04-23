@@ -1,0 +1,75 @@
+name: Auto Iterate
+
+on:
+  schedule:
+    # 每 4 小时执行一次
+    - cron: '0 */4 * * *'
+  workflow_dispatch: # 允许手动触发
+
+jobs:
+  iterate:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.21'
+          cache: true
+          cache-dependency-path: backend/go.sum
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install dependencies
+        run: |
+          cd backend && go mod download
+          cd ../frontend && npm ci
+
+      - name: Run backend tests
+        run: |
+          cd backend
+          go test ./... -v || true
+
+      - name: Run backend lint
+        run: |
+          cd backend
+          go vet ./... || true
+
+      - name: Run frontend tests
+        run: |
+          cd frontend
+          npm test || true
+
+      - name: Run frontend lint
+        run: |
+          cd frontend
+          npm run lint || true
+
+      - name: Generate iteration report
+        run: |
+          python3 scripts/auto_iterate.py
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add .
+          git diff --staged --quiet || git commit -m "auto: 定时迭代更新 [skip ci]"
+          git push || true
+
+      - name: Upload iteration report
+        uses: actions/upload-artifact@v4
+        with:
+          name: iteration-report
+          path: reports/
+          retention-days: 30

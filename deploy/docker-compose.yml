@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.backend
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - DATABASE_PATH=/data/agentcraft.db
+      - JWT_SECRET=agentcraft-secret-key-change-in-production
+      - ENV=production
+    volumes:
+      - agentcraft-data:/data
+    restart: unless-stopped
+    networks:
+      - agentcraft-network
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - agentcraft-network
+
+volumes:
+  agentcraft-data:
+
+networks:
+  agentcraft-network:
+    driver: bridge
