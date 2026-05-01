@@ -1,0 +1,1448 @@
+{
+  "agents": [
+    "Agent-1",
+    "Agent-2",
+    "Agent-3",
+    "Agent-4",
+    "Agent-5"
+  ],
+  "dates": [
+    "2026-04-18",
+    "2026-04-19",
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-24"
+  ],
+  "daily_gather": {
+    "Agent-1": [
+      {
+        "wood": 131,
+        "stone": 44,
+        "iron": 11,
+        "diamond": 5
+      },
+      {
+        "wood": 81,
+        "stone": 58,
+        "iron": 18,
+        "diamond": 2
+      },
+      {
+        "wood": 136,
+        "stone": 99,
+        "iron": 15,
+        "diamond": 10
+      },
+      {
+        "wood": 104,
+        "stone": 34,
+        "iron": 11,
+        "diamond": 2
+      },
+      {
+        "wood": 77,
+        "stone": 59,
+        "iron": 42,
+        "diamond": 10
+      },
+      {
+        "wood": 53,
+        "stone": 55,
+        "iron": 44,
+        "diamond": 7
+      },
+      {
+        "wood": 78,
+        "stone": 87,
+        "iron": 47,
+        "diamond": 5
+      }
+    ],
+    "Agent-2": [
+      {
+        "wood": 50,
+        "stone": 50,
+        "iron": 37,
+        "diamond": 6
+      },
+      {
+        "wood": 85,
+        "stone": 49,
+        "iron": 23,
+        "diamond": 6
+      },
+      {
+        "wood": 63,
+        "stone": 41,
+        "iron": 34,
+        "diamond": 2
+      },
+      {
+        "wood": 95,
+        "stone": 74,
+        "iron": 48,
+        "diamond": 5
+      },
+      {
+        "wood": 55,
+        "stone": 88,
+        "iron": 44,
+        "diamond": 2
+      },
+      {
+        "wood": 98,
+        "stone": 40,
+        "iron": 45,
+        "diamond": 5
+      },
+      {
+        "wood": 130,
+        "stone": 76,
+        "iron": 46,
+        "diamond": 4
+      }
+    ],
+    "Agent-3": [
+      {
+        "wood": 140,
+        "stone": 38,
+        "iron": 12,
+        "diamond": 4
+      },
+      {
+        "wood": 148,
+        "stone": 67,
+        "iron": 15,
+        "diamond": 4
+      },
+      {
+        "wood": 62,
+        "stone": 78,
+        "iron": 27,
+        "diamond": 8
+      },
+      {
+        "wood": 131,
+        "stone": 76,
+        "iron": 20,
+        "diamond": 6
+      },
+      {
+        "wood": 95,
+        "stone": 56,
+        "iron": 27,
+        "diamond": 2
+      },
+      {
+        "wood": 127,
+        "stone": 51,
+        "iron": 44,
+        "diamond": 4
+      },
+      {
+        "wood": 70,
+        "stone": 89,
+        "iron": 34,
+        "diamond": 5
+      }
+    ],
+    "Agent-4": [
+      {
+        "wood": 131,
+        "stone": 58,
+        "iron": 30,
+        "diamond": 1
+      },
+      {
+        "wood": 79,
+        "stone": 34,
+        "iron": 30,
+        "diamond": 7
+      },
+      {
+        "wood": 84,
+        "stone": 38,
+        "iron": 23,
+        "diamond": 10
+      },
+      {
+        "wood": 141,
+        "stone": 70,
+        "iron": 23,
+        "diamond": 8
+      },
+      {
+        "wood": 100,
+        "stone": 88,
+        "iron": 19,
+        "diamond": 5
+      },
+      {
+        "wood": 67,
+        "stone": 61,
+        "iron": 45,
+        "diamond": 9
+      },
+      {
+        "wood": 83,
+        "stone": 84,
+        "iron": 47,
+        "diamond": 7
+      }
+    ],
+    "Agent-5": [
+      {
+        "wood": 96,
+        "stone": 58,
+        "iron": 18,
+        "diamond": 9
+      },
+      {
+        "wood": 113,
+        "stone": 41,
+        "iron": 13,
+        "diamond": 2
+      },
+      {
+        "wood": 69,
+        "stone": 50,
+        "iron": 37,
+        "diamond": 10
+      },
+      {
+        "wood": 58,
+        "stone": 79,
+        "iron": 34,
+        "diamond": 10
+      },
+      {
+        "wood": 109,
+        "stone": 97,
+        "iron": 26,
+        "diamond": 9
+      },
+      {
+        "wood": 51,
+        "stone": 44,
+        "iron": 44,
+        "diamond": 5
+      },
+      {
+        "wood": 148,
+        "stone": 73,
+        "iron": 17,
+        "diamond": 5
+      }
+    ]
+  },
+  "total_inventory": {
+    "wood": 3338,
+    "stone": 2184,
+    "iron": 1050,
+    "diamond": 201
+  },
+  "world_resources": [
+    {
+      "x": 55,
+      "y": 20,
+      "type": "diamond",
+      "amount": 103
+    },
+    {
+      "x": 92,
+      "y": 92,
+      "type": "iron",
+      "amount": 612
+    },
+    {
+      "x": 97,
+      "y": 22,
+      "type": "wood",
+      "amount": 991
+    },
+    {
+      "x": 80,
+      "y": 38,
+      "type": "stone",
+      "amount": 256
+    },
+    {
+      "x": 47,
+      "y": 97,
+      "type": "stone",
+      "amount": 652
+    },
+    {
+      "x": 99,
+      "y": 67,
+      "type": "wood",
+      "amount": 713
+    },
+    {
+      "x": 41,
+      "y": 62,
+      "type": "wood",
+      "amount": 214
+    },
+    {
+      "x": 46,
+      "y": 39,
+      "type": "stone",
+      "amount": 159
+    },
+    {
+      "x": 30,
+      "y": 72,
+      "type": "wood",
+      "amount": 187
+    },
+    {
+      "x": 93,
+      "y": 62,
+      "type": "wood",
+      "amount": 878
+    },
+    {
+      "x": 68,
+      "y": 98,
+      "type": "stone",
+      "amount": 231
+    },
+    {
+      "x": 84,
+      "y": 60,
+      "type": "stone",
+      "amount": 371
+    },
+    {
+      "x": 67,
+      "y": 77,
+      "type": "diamond",
+      "amount": 316
+    },
+    {
+      "x": 69,
+      "y": 96,
+      "type": "stone",
+      "amount": 830
+    },
+    {
+      "x": 39,
+      "y": 51,
+      "type": "iron",
+      "amount": 548
+    },
+    {
+      "x": 66,
+      "y": 57,
+      "type": "wood",
+      "amount": 353
+    },
+    {
+      "x": 28,
+      "y": 8,
+      "type": "iron",
+      "amount": 121
+    },
+    {
+      "x": 75,
+      "y": 70,
+      "type": "stone",
+      "amount": 702
+    },
+    {
+      "x": 28,
+      "y": 0,
+      "type": "wood",
+      "amount": 824
+    },
+    {
+      "x": 80,
+      "y": 7,
+      "type": "stone",
+      "amount": 169
+    },
+    {
+      "x": 4,
+      "y": 42,
+      "type": "wood",
+      "amount": 626
+    },
+    {
+      "x": 30,
+      "y": 35,
+      "type": "diamond",
+      "amount": 319
+    },
+    {
+      "x": 69,
+      "y": 16,
+      "type": "diamond",
+      "amount": 348
+    },
+    {
+      "x": 60,
+      "y": 52,
+      "type": "stone",
+      "amount": 196
+    },
+    {
+      "x": 12,
+      "y": 84,
+      "type": "diamond",
+      "amount": 462
+    },
+    {
+      "x": 54,
+      "y": 52,
+      "type": "diamond",
+      "amount": 984
+    },
+    {
+      "x": 93,
+      "y": 6,
+      "type": "wood",
+      "amount": 162
+    },
+    {
+      "x": 51,
+      "y": 93,
+      "type": "iron",
+      "amount": 919
+    },
+    {
+      "x": 13,
+      "y": 31,
+      "type": "stone",
+      "amount": 294
+    },
+    {
+      "x": 68,
+      "y": 57,
+      "type": "stone",
+      "amount": 532
+    },
+    {
+      "x": 23,
+      "y": 35,
+      "type": "diamond",
+      "amount": 355
+    },
+    {
+      "x": 9,
+      "y": 56,
+      "type": "wood",
+      "amount": 151
+    },
+    {
+      "x": 83,
+      "y": 69,
+      "type": "wood",
+      "amount": 195
+    },
+    {
+      "x": 96,
+      "y": 30,
+      "type": "stone",
+      "amount": 516
+    },
+    {
+      "x": 62,
+      "y": 61,
+      "type": "stone",
+      "amount": 985
+    },
+    {
+      "x": 51,
+      "y": 7,
+      "type": "stone",
+      "amount": 488
+    },
+    {
+      "x": 0,
+      "y": 49,
+      "type": "iron",
+      "amount": 902
+    },
+    {
+      "x": 58,
+      "y": 36,
+      "type": "diamond",
+      "amount": 813
+    },
+    {
+      "x": 93,
+      "y": 71,
+      "type": "diamond",
+      "amount": 258
+    },
+    {
+      "x": 24,
+      "y": 37,
+      "type": "stone",
+      "amount": 159
+    },
+    {
+      "x": 74,
+      "y": 94,
+      "type": "wood",
+      "amount": 865
+    },
+    {
+      "x": 40,
+      "y": 7,
+      "type": "wood",
+      "amount": 698
+    },
+    {
+      "x": 61,
+      "y": 64,
+      "type": "stone",
+      "amount": 158
+    },
+    {
+      "x": 65,
+      "y": 10,
+      "type": "stone",
+      "amount": 170
+    },
+    {
+      "x": 76,
+      "y": 8,
+      "type": "stone",
+      "amount": 513
+    },
+    {
+      "x": 15,
+      "y": 72,
+      "type": "stone",
+      "amount": 692
+    },
+    {
+      "x": 76,
+      "y": 5,
+      "type": "wood",
+      "amount": 529
+    },
+    {
+      "x": 84,
+      "y": 74,
+      "type": "iron",
+      "amount": 367
+    },
+    {
+      "x": 26,
+      "y": 85,
+      "type": "iron",
+      "amount": 344
+    },
+    {
+      "x": 33,
+      "y": 50,
+      "type": "stone",
+      "amount": 787
+    },
+    {
+      "x": 82,
+      "y": 38,
+      "type": "diamond",
+      "amount": 423
+    },
+    {
+      "x": 96,
+      "y": 9,
+      "type": "wood",
+      "amount": 569
+    },
+    {
+      "x": 79,
+      "y": 72,
+      "type": "wood",
+      "amount": 175
+    },
+    {
+      "x": 68,
+      "y": 27,
+      "type": "iron",
+      "amount": 235
+    },
+    {
+      "x": 44,
+      "y": 8,
+      "type": "stone",
+      "amount": 478
+    },
+    {
+      "x": 36,
+      "y": 20,
+      "type": "diamond",
+      "amount": 953
+    },
+    {
+      "x": 69,
+      "y": 90,
+      "type": "iron",
+      "amount": 726
+    },
+    {
+      "x": 83,
+      "y": 67,
+      "type": "wood",
+      "amount": 783
+    },
+    {
+      "x": 70,
+      "y": 38,
+      "type": "wood",
+      "amount": 999
+    },
+    {
+      "x": 17,
+      "y": 33,
+      "type": "wood",
+      "amount": 209
+    },
+    {
+      "x": 95,
+      "y": 70,
+      "type": "stone",
+      "amount": 378
+    },
+    {
+      "x": 36,
+      "y": 77,
+      "type": "stone",
+      "amount": 834
+    },
+    {
+      "x": 43,
+      "y": 26,
+      "type": "iron",
+      "amount": 617
+    },
+    {
+      "x": 62,
+      "y": 32,
+      "type": "wood",
+      "amount": 194
+    },
+    {
+      "x": 81,
+      "y": 54,
+      "type": "iron",
+      "amount": 145
+    },
+    {
+      "x": 0,
+      "y": 42,
+      "type": "stone",
+      "amount": 752
+    },
+    {
+      "x": 33,
+      "y": 20,
+      "type": "diamond",
+      "amount": 664
+    },
+    {
+      "x": 90,
+      "y": 54,
+      "type": "wood",
+      "amount": 214
+    },
+    {
+      "x": 9,
+      "y": 88,
+      "type": "stone",
+      "amount": 658
+    },
+    {
+      "x": 4,
+      "y": 47,
+      "type": "stone",
+      "amount": 540
+    },
+    {
+      "x": 16,
+      "y": 5,
+      "type": "iron",
+      "amount": 473
+    },
+    {
+      "x": 5,
+      "y": 45,
+      "type": "stone",
+      "amount": 798
+    },
+    {
+      "x": 31,
+      "y": 85,
+      "type": "wood",
+      "amount": 462
+    },
+    {
+      "x": 99,
+      "y": 71,
+      "type": "diamond",
+      "amount": 735
+    },
+    {
+      "x": 95,
+      "y": 19,
+      "type": "stone",
+      "amount": 985
+    },
+    {
+      "x": 20,
+      "y": 22,
+      "type": "diamond",
+      "amount": 125
+    },
+    {
+      "x": 22,
+      "y": 94,
+      "type": "iron",
+      "amount": 901
+    },
+    {
+      "x": 52,
+      "y": 85,
+      "type": "stone",
+      "amount": 373
+    },
+    {
+      "x": 20,
+      "y": 89,
+      "type": "wood",
+      "amount": 491
+    },
+    {
+      "x": 4,
+      "y": 60,
+      "type": "stone",
+      "amount": 304
+    },
+    {
+      "x": 58,
+      "y": 44,
+      "type": "iron",
+      "amount": 940
+    },
+    {
+      "x": 29,
+      "y": 28,
+      "type": "wood",
+      "amount": 775
+    },
+    {
+      "x": 24,
+      "y": 51,
+      "type": "iron",
+      "amount": 385
+    },
+    {
+      "x": 8,
+      "y": 98,
+      "type": "iron",
+      "amount": 459
+    },
+    {
+      "x": 82,
+      "y": 65,
+      "type": "diamond",
+      "amount": 795
+    },
+    {
+      "x": 68,
+      "y": 42,
+      "type": "wood",
+      "amount": 218
+    },
+    {
+      "x": 33,
+      "y": 22,
+      "type": "iron",
+      "amount": 139
+    },
+    {
+      "x": 13,
+      "y": 76,
+      "type": "diamond",
+      "amount": 453
+    },
+    {
+      "x": 93,
+      "y": 40,
+      "type": "diamond",
+      "amount": 720
+    },
+    {
+      "x": 65,
+      "y": 14,
+      "type": "diamond",
+      "amount": 690
+    },
+    {
+      "x": 24,
+      "y": 32,
+      "type": "wood",
+      "amount": 825
+    },
+    {
+      "x": 55,
+      "y": 0,
+      "type": "stone",
+      "amount": 472
+    },
+    {
+      "x": 55,
+      "y": 8,
+      "type": "iron",
+      "amount": 738
+    },
+    {
+      "x": 40,
+      "y": 84,
+      "type": "wood",
+      "amount": 837
+    },
+    {
+      "x": 38,
+      "y": 64,
+      "type": "iron",
+      "amount": 782
+    },
+    {
+      "x": 52,
+      "y": 41,
+      "type": "diamond",
+      "amount": 813
+    },
+    {
+      "x": 37,
+      "y": 70,
+      "type": "stone",
+      "amount": 296
+    },
+    {
+      "x": 53,
+      "y": 85,
+      "type": "diamond",
+      "amount": 793
+    },
+    {
+      "x": 95,
+      "y": 22,
+      "type": "iron",
+      "amount": 515
+    },
+    {
+      "x": 70,
+      "y": 0,
+      "type": "iron",
+      "amount": 393
+    },
+    {
+      "x": 26,
+      "y": 55,
+      "type": "iron",
+      "amount": 576
+    },
+    {
+      "x": 56,
+      "y": 56,
+      "type": "stone",
+      "amount": 623
+    },
+    {
+      "x": 60,
+      "y": 94,
+      "type": "stone",
+      "amount": 774
+    },
+    {
+      "x": 10,
+      "y": 36,
+      "type": "iron",
+      "amount": 195
+    },
+    {
+      "x": 96,
+      "y": 30,
+      "type": "iron",
+      "amount": 330
+    },
+    {
+      "x": 25,
+      "y": 18,
+      "type": "wood",
+      "amount": 147
+    },
+    {
+      "x": 31,
+      "y": 60,
+      "type": "wood",
+      "amount": 566
+    },
+    {
+      "x": 53,
+      "y": 80,
+      "type": "stone",
+      "amount": 835
+    },
+    {
+      "x": 89,
+      "y": 49,
+      "type": "diamond",
+      "amount": 509
+    },
+    {
+      "x": 31,
+      "y": 18,
+      "type": "wood",
+      "amount": 868
+    },
+    {
+      "x": 98,
+      "y": 13,
+      "type": "diamond",
+      "amount": 324
+    },
+    {
+      "x": 22,
+      "y": 89,
+      "type": "diamond",
+      "amount": 151
+    },
+    {
+      "x": 71,
+      "y": 31,
+      "type": "wood",
+      "amount": 567
+    },
+    {
+      "x": 17,
+      "y": 59,
+      "type": "iron",
+      "amount": 873
+    },
+    {
+      "x": 56,
+      "y": 78,
+      "type": "diamond",
+      "amount": 950
+    },
+    {
+      "x": 70,
+      "y": 57,
+      "type": "stone",
+      "amount": 861
+    },
+    {
+      "x": 60,
+      "y": 57,
+      "type": "iron",
+      "amount": 869
+    },
+    {
+      "x": 31,
+      "y": 81,
+      "type": "iron",
+      "amount": 884
+    },
+    {
+      "x": 99,
+      "y": 66,
+      "type": "diamond",
+      "amount": 741
+    },
+    {
+      "x": 30,
+      "y": 35,
+      "type": "diamond",
+      "amount": 179
+    },
+    {
+      "x": 91,
+      "y": 36,
+      "type": "stone",
+      "amount": 378
+    },
+    {
+      "x": 42,
+      "y": 40,
+      "type": "wood",
+      "amount": 241
+    },
+    {
+      "x": 19,
+      "y": 29,
+      "type": "diamond",
+      "amount": 810
+    },
+    {
+      "x": 19,
+      "y": 90,
+      "type": "stone",
+      "amount": 165
+    },
+    {
+      "x": 53,
+      "y": 52,
+      "type": "iron",
+      "amount": 655
+    },
+    {
+      "x": 59,
+      "y": 53,
+      "type": "wood",
+      "amount": 311
+    },
+    {
+      "x": 53,
+      "y": 49,
+      "type": "wood",
+      "amount": 977
+    },
+    {
+      "x": 97,
+      "y": 73,
+      "type": "diamond",
+      "amount": 588
+    },
+    {
+      "x": 0,
+      "y": 45,
+      "type": "iron",
+      "amount": 871
+    },
+    {
+      "x": 49,
+      "y": 53,
+      "type": "stone",
+      "amount": 599
+    },
+    {
+      "x": 28,
+      "y": 34,
+      "type": "diamond",
+      "amount": 597
+    },
+    {
+      "x": 3,
+      "y": 49,
+      "type": "iron",
+      "amount": 784
+    },
+    {
+      "x": 86,
+      "y": 51,
+      "type": "stone",
+      "amount": 960
+    },
+    {
+      "x": 59,
+      "y": 16,
+      "type": "wood",
+      "amount": 503
+    },
+    {
+      "x": 75,
+      "y": 72,
+      "type": "wood",
+      "amount": 185
+    },
+    {
+      "x": 82,
+      "y": 54,
+      "type": "stone",
+      "amount": 987
+    },
+    {
+      "x": 59,
+      "y": 23,
+      "type": "wood",
+      "amount": 366
+    },
+    {
+      "x": 48,
+      "y": 41,
+      "type": "stone",
+      "amount": 565
+    },
+    {
+      "x": 41,
+      "y": 43,
+      "type": "diamond",
+      "amount": 384
+    },
+    {
+      "x": 96,
+      "y": 53,
+      "type": "iron",
+      "amount": 954
+    },
+    {
+      "x": 10,
+      "y": 60,
+      "type": "wood",
+      "amount": 867
+    },
+    {
+      "x": 69,
+      "y": 6,
+      "type": "iron",
+      "amount": 329
+    },
+    {
+      "x": 83,
+      "y": 8,
+      "type": "wood",
+      "amount": 872
+    },
+    {
+      "x": 3,
+      "y": 31,
+      "type": "stone",
+      "amount": 959
+    },
+    {
+      "x": 2,
+      "y": 79,
+      "type": "stone",
+      "amount": 344
+    },
+    {
+      "x": 16,
+      "y": 60,
+      "type": "wood",
+      "amount": 677
+    },
+    {
+      "x": 27,
+      "y": 59,
+      "type": "iron",
+      "amount": 885
+    },
+    {
+      "x": 47,
+      "y": 21,
+      "type": "wood",
+      "amount": 896
+    },
+    {
+      "x": 20,
+      "y": 39,
+      "type": "wood",
+      "amount": 692
+    },
+    {
+      "x": 3,
+      "y": 39,
+      "type": "diamond",
+      "amount": 506
+    },
+    {
+      "x": 91,
+      "y": 25,
+      "type": "wood",
+      "amount": 706
+    },
+    {
+      "x": 88,
+      "y": 80,
+      "type": "stone",
+      "amount": 204
+    },
+    {
+      "x": 89,
+      "y": 98,
+      "type": "iron",
+      "amount": 970
+    },
+    {
+      "x": 87,
+      "y": 76,
+      "type": "wood",
+      "amount": 915
+    },
+    {
+      "x": 72,
+      "y": 5,
+      "type": "iron",
+      "amount": 645
+    },
+    {
+      "x": 54,
+      "y": 84,
+      "type": "iron",
+      "amount": 170
+    },
+    {
+      "x": 64,
+      "y": 82,
+      "type": "iron",
+      "amount": 112
+    },
+    {
+      "x": 53,
+      "y": 62,
+      "type": "wood",
+      "amount": 543
+    },
+    {
+      "x": 46,
+      "y": 81,
+      "type": "diamond",
+      "amount": 824
+    },
+    {
+      "x": 19,
+      "y": 55,
+      "type": "stone",
+      "amount": 851
+    },
+    {
+      "x": 66,
+      "y": 83,
+      "type": "iron",
+      "amount": 730
+    },
+    {
+      "x": 68,
+      "y": 99,
+      "type": "diamond",
+      "amount": 576
+    },
+    {
+      "x": 55,
+      "y": 93,
+      "type": "iron",
+      "amount": 430
+    },
+    {
+      "x": 31,
+      "y": 11,
+      "type": "iron",
+      "amount": 561
+    },
+    {
+      "x": 31,
+      "y": 96,
+      "type": "diamond",
+      "amount": 683
+    },
+    {
+      "x": 78,
+      "y": 85,
+      "type": "diamond",
+      "amount": 444
+    },
+    {
+      "x": 3,
+      "y": 63,
+      "type": "iron",
+      "amount": 286
+    },
+    {
+      "x": 62,
+      "y": 27,
+      "type": "iron",
+      "amount": 916
+    },
+    {
+      "x": 33,
+      "y": 43,
+      "type": "iron",
+      "amount": 710
+    },
+    {
+      "x": 89,
+      "y": 35,
+      "type": "wood",
+      "amount": 629
+    },
+    {
+      "x": 24,
+      "y": 10,
+      "type": "stone",
+      "amount": 837
+    },
+    {
+      "x": 52,
+      "y": 62,
+      "type": "stone",
+      "amount": 807
+    },
+    {
+      "x": 60,
+      "y": 82,
+      "type": "diamond",
+      "amount": 558
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "type": "iron",
+      "amount": 326
+    },
+    {
+      "x": 51,
+      "y": 88,
+      "type": "stone",
+      "amount": 413
+    },
+    {
+      "x": 84,
+      "y": 74,
+      "type": "iron",
+      "amount": 584
+    },
+    {
+      "x": 70,
+      "y": 67,
+      "type": "iron",
+      "amount": 535
+    },
+    {
+      "x": 95,
+      "y": 70,
+      "type": "iron",
+      "amount": 460
+    },
+    {
+      "x": 89,
+      "y": 58,
+      "type": "iron",
+      "amount": 413
+    },
+    {
+      "x": 32,
+      "y": 29,
+      "type": "wood",
+      "amount": 838
+    },
+    {
+      "x": 24,
+      "y": 40,
+      "type": "wood",
+      "amount": 860
+    },
+    {
+      "x": 68,
+      "y": 97,
+      "type": "stone",
+      "amount": 296
+    },
+    {
+      "x": 27,
+      "y": 94,
+      "type": "diamond",
+      "amount": 383
+    },
+    {
+      "x": 92,
+      "y": 75,
+      "type": "iron",
+      "amount": 202
+    },
+    {
+      "x": 24,
+      "y": 37,
+      "type": "stone",
+      "amount": 469
+    },
+    {
+      "x": 22,
+      "y": 38,
+      "type": "wood",
+      "amount": 825
+    },
+    {
+      "x": 68,
+      "y": 16,
+      "type": "iron",
+      "amount": 146
+    },
+    {
+      "x": 6,
+      "y": 70,
+      "type": "iron",
+      "amount": 814
+    },
+    {
+      "x": 16,
+      "y": 81,
+      "type": "diamond",
+      "amount": 205
+    },
+    {
+      "x": 1,
+      "y": 73,
+      "type": "iron",
+      "amount": 580
+    },
+    {
+      "x": 61,
+      "y": 56,
+      "type": "iron",
+      "amount": 288
+    },
+    {
+      "x": 6,
+      "y": 32,
+      "type": "diamond",
+      "amount": 216
+    },
+    {
+      "x": 8,
+      "y": 51,
+      "type": "diamond",
+      "amount": 175
+    },
+    {
+      "x": 73,
+      "y": 80,
+      "type": "wood",
+      "amount": 255
+    },
+    {
+      "x": 19,
+      "y": 72,
+      "type": "iron",
+      "amount": 187
+    },
+    {
+      "x": 31,
+      "y": 15,
+      "type": "diamond",
+      "amount": 720
+    },
+    {
+      "x": 76,
+      "y": 79,
+      "type": "stone",
+      "amount": 894
+    },
+    {
+      "x": 66,
+      "y": 48,
+      "type": "diamond",
+      "amount": 553
+    },
+    {
+      "x": 38,
+      "y": 75,
+      "type": "diamond",
+      "amount": 412
+    },
+    {
+      "x": 72,
+      "y": 79,
+      "type": "wood",
+      "amount": 724
+    }
+  ]
+}
