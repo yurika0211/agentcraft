@@ -1,10 +1,5 @@
 name: Auto Iterate
 
-on:
-  schedule:
-    # 每 4 小时执行一次
-    - cron: '0 */4 * * *'
-  workflow_dispatch: # 允许手动触发
 
 jobs:
   iterate:
